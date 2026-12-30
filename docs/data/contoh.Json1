@@ -1,0 +1,6 @@
+{"id":"c001","text":"Selamat! Anda menang Rp50jt. Transfer biaya admin ke [REKENING]","is_scam":true,"risk":"tinggi","category":"hadiah_palsu","red_flags":["hadiah tak terduga","minta transfer dulu"],"source":"sintetis"}
+{"id":"c002","text":"Kak, paketnya tertahan. Cek resinya di file RESI.apk ya","is_scam":true,"risk":"tinggi","category":"apk_berbahaya","red_flags":["file APK dari pengirim tak dikenal"],"source":"sintetis"}
+{"id":"c003","text":"Kami dari CS bank. Sebutkan kode OTP yang baru masuk agar akun tidak diblokir","is_scam":true,"risk":"tinggi","category":"phishing_akun","red_flags":["minta OTP","ancaman blokir"],"source":"sintetis"}
+{"id":"c004","text":"Kerja cuma like video, komisi harian. Minat? Balas YA","is_scam":true,"risk":"sedang","category":"lowongan_palsu","red_flags":["imbalan mudah untuk tugas sepele"],"source":"sintetis"}
+{"id":"c005","text":"Besok kelompok kita kumpul jam 10 di perpus ya","is_scam":false,"risk":"rendah","category":"normal","red_flags":[],"source":"sintetis"}
+{"id":"c006","text":"JANGAN BERIKAN kode OTP [OTP] kepada siapa pun, termasuk petugas kami.","is_scam":false,"risk":"rendah","category":"normal","red_flags":[],"source":"sintetis"}
