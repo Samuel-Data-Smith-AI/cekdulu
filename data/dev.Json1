@@ -1,0 +1,10 @@
+{"id":"d001","text":"Selamat nomor Anda terpilih dapat motor gratis. Bayar pajak hadiah ke [REKENING] hari ini","is_scam":true,"risk":"tinggi","category":"hadiah_palsu","red_flags":["hadiah tak terduga","minta transfer dulu","mendesak"],"source":"sintetis"}
+{"id":"d002","text":"Anda kena tilang elektronik. Lihat bukti foto di Surat_Tilang.apk","is_scam":true,"risk":"tinggi","category":"apk_berbahaya","red_flags":["minta buka file APK"],"source":"sintetis"}
+{"id":"d003","text":"Tarif transfer bank berubah. Jika tidak setuju, isi formulir di [LINK]","is_scam":true,"risk":"tinggi","category":"phishing_akun","red_flags":["link tidak resmi","memancing kepanikan"],"source":"sintetis"}
+{"id":"d004","text":"Ma, ini nomor baruku. Tolong isikan pulsa 100rb dulu, nanti aku ganti","is_scam":true,"risk":"tinggi","category":"penyamaran","red_flags":["nomor baru mengaku keluarga","minta uang"],"source":"sintetis"}
+{"id":"d005","text":"Modal 500rb jadi 5 juta dalam 3 hari, dijamin untung. Transfer sekarang","is_scam":true,"risk":"tinggi","category":"investasi_bodong","red_flags":["janji untung pasti","minta transfer"],"source":"sintetis"}
+{"id":"d006","text":"iPhone baru cuma 2 juta kak. Jangan lewat marketplace, transfer langsung ke [REKENING]","is_scam":true,"risk":"tinggi","category":"toko_palsu","red_flags":["harga terlalu murah","bayar di luar platform"],"source":"sintetis"}
+{"id":"d007","text":"Halo, ada kerja dari rumah gaji 300rb per hari tanpa pengalaman. Mau info?","is_scam":true,"risk":"sedang","category":"lowongan_palsu","red_flags":["gaji tidak wajar untuk tugas mudah"],"source":"sintetis"}
+{"id":"d008","text":"Ma, aku pulang telat ya, masih ada kelas","is_scam":false,"risk":"rendah","category":"normal","red_flags":[],"source":"sintetis"}
+{"id":"d009","text":"Waspada penipuan! Kami tidak pernah meminta OTP atau PIN Anda","is_scam":false,"risk":"rendah","category":"normal","red_flags":[],"source":"sintetis"}
+{"id":"d010","text":"Uang patungan makan kemarin 25rb ya, transfer aja kalau sempat","is_scam":false,"risk":"rendah","category":"normal","red_flags":[],"source":"sintetis"}
